@@ -1,0 +1,14 @@
+[project]
+name = "bakery-hub-4f8d"
+version = "1.0.0"
+authors = [
+    {name = "Zachary"}
+]
+description = "A high-performance inventory management system for bakery workshop."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "django",
+    "django-jazzmin",
+    "pillow"
+]
